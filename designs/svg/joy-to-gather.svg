@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Joy to Gather</title>
+  <desc id="desc">Original holiday ornament design with star and festive typography</desc>
+  <rect width="1000" height="1000" fill="#F8F4F0"/>
+  <!-- Ornament cap -->
+  <rect x="455" y="160" width="90" height="40" rx="6" fill="#C9A227"/>
+  <rect x="470" y="140" width="60" height="25" rx="4" fill="#B8922A"/>
+  <!-- Hanger loop -->
+  <path d="M500 140 Q500 80 500 60" fill="none" stroke="#C9A227" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="500" cy="55" r="18" fill="none" stroke="#C9A227" stroke-width="10"/>
+  <!-- Ornament body -->
+  <circle cx="500" cy="480" r="280" fill="#C45C4A"/>
+  <circle cx="500" cy="480" r="280" fill="none" stroke="#A8483A" stroke-width="8"/>
+  <!-- Highlight -->
+  <ellipse cx="400" cy="380" rx="60" ry="90" fill="#E07A6A" opacity="0.4"/>
+  <!-- Inner decorative ring -->
+  <circle cx="500" cy="480" r="200" fill="none" stroke="#F5E6C8" stroke-width="4" stroke-dasharray="12 10"/>
+  <!-- Star -->
+  <polygon points="500,320 520,390 595,390 535,435 555,510 500,465 445,510 465,435 405,390 480,390" fill="#F5E6C8"/>
+  <!-- Typography inside ornament -->
+  <text x="500" y="580" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-style="italic" fill="#F5E6C8">Joy to</text>
+  <text x="500" y="650" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="4" fill="#FFF8E8">GATHER</text>
+  <!-- Bottom text -->
+  <text x="500" y="860" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" letter-spacing="5" fill="#6A5A4A">MAKE ROOM FOR JOY</text>
+</svg>

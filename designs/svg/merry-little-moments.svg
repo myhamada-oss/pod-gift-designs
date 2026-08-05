@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Merry Little Moments</title>
+  <desc id="desc">Original holiday design: cute cartoon cocoa mug with scarf and snow</desc>
+  <rect width="1000" height="1000" fill="#FDF6F0"/>
+  <!-- Snow dots -->
+  <g fill="#C9DCE8">
+    <circle cx="180" cy="200" r="8"/><circle cx="820" cy="180" r="6"/>
+    <circle cx="250" cy="320" r="5"/><circle cx="750" cy="300" r="7"/>
+    <circle cx="150" cy="500" r="6"/><circle cx="850" cy="480" r="5"/>
+    <circle cx="300" cy="150" r="4"/><circle cx="700" cy="140" r="5"/>
+    <circle cx="400" cy="100" r="6"/><circle cx="600" cy="90" r="4"/>
+  </g>
+  <!-- Mug body -->
+  <rect x="340" y="380" width="300" height="280" rx="30" fill="#E8F4F8"/>
+  <rect x="340" y="380" width="300" height="280" rx="30" fill="none" stroke="#5A7A8A" stroke-width="8"/>
+  <!-- Mug stripes -->
+  <rect x="340" y="460" width="300" height="28" fill="#C45C4A"/>
+  <rect x="340" y="520" width="300" height="28" fill="#C45C4A"/>
+  <!-- Handle -->
+  <path d="M640 430 Q740 430 740 520 Q740 610 640 610" fill="none" stroke="#5A7A8A" stroke-width="28" stroke-linecap="round"/>
+  <path d="M640 450 Q710 450 710 520 Q710 590 640 590" fill="none" stroke="#FDF6F0" stroke-width="12"/>
+  <!-- Cocoa top -->
+  <ellipse cx="490" cy="390" rx="130" ry="35" fill="#6B3F2A"/>
+  <!-- Steam -->
+  <path d="M440 340 Q430 300 450 270" fill="none" stroke="#B0C4D0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M490 330 Q505 290 485 250" fill="none" stroke="#B0C4D0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M540 340 Q555 305 535 270" fill="none" stroke="#B0C4D0" stroke-width="8" stroke-linecap="round"/>
+  <!-- Cute face on mug -->
+  <circle cx="450" cy="560" r="10" fill="#3D4A52"/>
+  <circle cx="530" cy="560" r="10" fill="#3D4A52"/>
+  <path d="M460 595 Q490 615 520 595" fill="none" stroke="#3D4A52" stroke-width="6" stroke-linecap="round"/>
+  <!-- Blush -->
+  <ellipse cx="425" cy="580" rx="14" ry="8" fill="#F5A0A0" opacity="0.6"/>
+  <ellipse cx="555" cy="580" rx="14" ry="8" fill="#F5A0A0" opacity="0.6"/>
+  <!-- Scarf around mug base -->
+  <path d="M320 640 Q490 680 660 640" fill="#2F6B4F" stroke="#2F6B4F" stroke-width="36" stroke-linecap="round"/>
+  <path d="M600 650 L680 750 L640 760 L580 680 Z" fill="#2F6B4F"/>
+  <path d="M620 670 L690 740" stroke="#C45C4A" stroke-width="6"/>
+  <path d="M640 680 L700 745" stroke="#C45C4A" stroke-width="6"/>
+  <!-- Typography -->
+  <text x="500" y="200" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-style="italic" fill="#C45C4A">Merry Little</text>
+  <text x="500" y="280" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="4" fill="#2F4A3A">MOMENTS</text>
+  <text x="500" y="860" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" letter-spacing="3" fill="#6A7A6A">SIP · SMILE · REPEAT</text>
+</svg>

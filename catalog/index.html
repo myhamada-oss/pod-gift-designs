@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everkind Co. · Gift-Ready POD Collection</title>
+  <meta name="description" content="Everkind Co. original print-on-demand designs for faith, motivation, nature, and holiday gifting.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 56 56" aria-hidden="true">
+          <path d="M28 48 C28 28 48 8 56 8 C56 28 40 48 28 48 Z" fill="#3D6B4F"/>
+          <path d="M28 48 C28 28 8 8 0 8 C0 28 16 48 28 48 Z" fill="#2F5A42"/>
+          <line x1="28" y1="48" x2="28" y2="12" stroke="#F4F6F2" stroke-width="2"/>
+        </svg>
+        <div class="brand-text">
+          <div class="brand-name">Everkind<span>CO.</span></div>
+          <div class="brand-tag">Gifts that feel like home</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#collection">Collection</a>
+        <a href="#themes">Themes</a>
+        <a href="../README.md">README</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Everkind Co. introduction">
+      <div class="hero-copy">
+        <h1>Everkind <em>Co.</em></h1>
+        <p class="hero-lead">A cohesive gift line of original faith, motivational, nature, and holiday designs—ready for mugs, apparel, ornaments, and wall art.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">Browse the collection</a>
+          <a class="btn btn-ghost" href="#themes">Explore themes</a>
+        </div>
+      </div>
+      <div class="hero-stage">
+        <div class="hero-visual">
+          <img src="../designs/svg/rooted-in-grace.svg" alt="Featured design: Rooted in Grace">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="themes">
+      <div class="section-head">
+        <div>
+          <h2>Four gift-ready themes</h2>
+          <p>Designed as a mini shop line—reused across drinkware, apparel, home décor, and accessories.</p>
+        </div>
+      </div>
+      <div class="themes-row">
+        <article class="theme-tile">
+          <h3>Faith</h3>
+          <p>Quiet strength, scripture-inspired phrasing, and nature metaphors for everyday encouragement.</p>
+        </article>
+        <article class="theme-tile">
+          <h3>Motivational</h3>
+          <p>Bold sans + elegant script pairings that feel gift-ready without shouting.</p>
+        </article>
+        <article class="theme-tile">
+          <h3>Nature</h3>
+          <p>Wildlife and landscape illustrations with soft palettes for posters, totes, and tees.</p>
+        </article>
+        <article class="theme-tile">
+          <h3>Holiday</h3>
+          <p>Cute seasonal cartoons and ornament-ready graphics for Christmas gifting.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="section-head">
+        <div>
+          <h2>The collection</h2>
+          <p>Twelve original designs. Click any card for mockups on multiple product surfaces.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter by theme">
+          <button class="chip active" data-filter="all" type="button">All</button>
+          <button class="chip" data-filter="faith" type="button">Faith</button>
+          <button class="chip" data-filter="motivational" type="button">Motivational</button>
+          <button class="chip" data-filter="nature" type="button">Nature</button>
+          <button class="chip" data-filter="holiday" type="button">Holiday</button>
+          <button class="chip" data-filter="love" type="button">Love</button>
+        </div>
+      </div>
+
+      <div class="grid" id="design-grid">
+        <!-- cards injected by catalog.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong style="color:var(--ink)">Everkind Co.</strong><br>
+      Original POD designs · Not affiliated with any reference store
+    </div>
+    <div>
+      Open locally: <code>catalog/index.html</code><br>
+      Assets: <code>designs/svg/</code>
+    </div>
+  </footer>
+
+  <script src="js/catalog.js"></script>
+</body>
+</html>

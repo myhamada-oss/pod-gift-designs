@@ -1,0 +1,141 @@
+{
+  "brand": {
+    "name": "Everkind Co.",
+    "tagline": "Gifts that feel like home",
+    "description": "An original print-on-demand gift collection spanning faith, motivation, nature, and holiday designs—crafted for mugs, apparel, home decor, and more."
+  },
+  "designs": [
+    {
+      "id": "rooted-in-grace",
+      "title": "Rooted in Grace",
+      "theme": "faith",
+      "slogan": "Rooted in Grace",
+      "description": "A steadfast tree with deep roots and a quiet cross in the canopy—faith that holds through every season.",
+      "asset": "svg/rooted-in-grace.svg",
+      "surfaces": ["mug", "tee", "tote", "poster"],
+      "priceFrom": 14.99
+    },
+    {
+      "id": "walk-by-faith",
+      "title": "Walk by Faith",
+      "theme": "faith",
+      "slogan": "Walk by Faith — Not by Sight",
+      "description": "A winding trail toward snow-capped peaks for the believer who keeps stepping forward.",
+      "asset": "svg/walk-by-faith.svg",
+      "surfaces": ["tee", "hoodie", "mug", "poster"],
+      "priceFrom": 16.99
+    },
+    {
+      "id": "peace-like-a-river",
+      "title": "Peace Like a River",
+      "theme": "faith",
+      "slogan": "Peace Like a River",
+      "description": "Flowing water and a gentle dove with an olive branch—steady peace for everyday walls and desks.",
+      "asset": "svg/peace-like-a-river.svg",
+      "surfaces": ["poster", "mug", "journal", "tote"],
+      "priceFrom": 15.99
+    },
+    {
+      "id": "bloom-anyway",
+      "title": "Bloom Anyway",
+      "theme": "motivational",
+      "slogan": "Bloom Anyway",
+      "description": "A wildflower bouquet for anyone growing through imperfect seasons.",
+      "asset": "svg/bloom-anyway.svg",
+      "surfaces": ["tote", "tee", "mug", "phone"],
+      "priceFrom": 14.99
+    },
+    {
+      "id": "still-rising",
+      "title": "Still Rising",
+      "theme": "motivational",
+      "slogan": "Still Rising — One Day at a Time",
+      "description": "A geometric sunrise over warm horizon bands—hope you can wear and hang.",
+      "asset": "svg/still-rising.svg",
+      "surfaces": ["mug", "poster", "tee", "hoodie"],
+      "priceFrom": 14.99
+    },
+    {
+      "id": "progress-over-perfect",
+      "title": "Progress Over Perfect",
+      "theme": "motivational",
+      "slogan": "Progress Over Perfect",
+      "description": "Ascending steps and a small flag at the top—permission to keep showing up.",
+      "asset": "svg/progress-over-perfect.svg",
+      "surfaces": ["journal", "tee", "mug", "poster"],
+      "priceFrom": 15.99
+    },
+    {
+      "id": "forest-whisper",
+      "title": "Forest Whisper",
+      "theme": "nature",
+      "slogan": "Forest Whisper — Listen to the Quiet",
+      "description": "A soft deer among pines for nature lovers who prefer the hush of the woods.",
+      "asset": "svg/forest-whisper.svg",
+      "surfaces": ["poster", "tote", "tee", "mug"],
+      "priceFrom": 16.99
+    },
+    {
+      "id": "mountain-quiet",
+      "title": "Mountain Quiet",
+      "theme": "nature",
+      "slogan": "Mountain Quiet — Find Your Stillness",
+      "description": "Minimal line peaks reflected in a calm lake—serenity for walls and desks.",
+      "asset": "svg/mountain-quiet.svg",
+      "surfaces": ["poster", "canvas", "mug", "phone"],
+      "priceFrom": 16.99
+    },
+    {
+      "id": "merry-little-moments",
+      "title": "Merry Little Moments",
+      "theme": "holiday",
+      "slogan": "Merry Little Moments",
+      "description": "A cheerful cocoa mug with scarf and snow—cute holiday cartoon energy for gift season.",
+      "asset": "svg/merry-little-moments.svg",
+      "surfaces": ["mug", "ornament", "tee", "tote"],
+      "priceFrom": 12.99
+    },
+    {
+      "id": "cocoa-candlelight",
+      "title": "Cocoa & Candlelight",
+      "theme": "holiday",
+      "slogan": "Cocoa & Candlelight",
+      "description": "A glowing candle with holly berries—warmth for ornaments, candles, and winter apparel.",
+      "asset": "svg/cocoa-candlelight.svg",
+      "surfaces": ["candle", "ornament", "mug", "poster"],
+      "priceFrom": 12.99
+    },
+    {
+      "id": "joy-to-gather",
+      "title": "Joy to Gather",
+      "theme": "holiday",
+      "slogan": "Joy to Gather",
+      "description": "A classic red ornament with star and invitation to gather—built for Christmas trees and cards.",
+      "asset": "svg/joy-to-gather.svg",
+      "surfaces": ["ornament", "mug", "tote", "tee"],
+      "priceFrom": 12.99
+    },
+    {
+      "id": "side-by-side",
+      "title": "Side by Side",
+      "theme": "love",
+      "slogan": "Side by Side — Always Better Together",
+      "description": "An original couple silhouette from behind—anniversary and Valentine-ready without copying any reference art.",
+      "asset": "svg/side-by-side.svg",
+      "surfaces": ["mug", "tee", "poster", "phone"],
+      "priceFrom": 14.99
+    }
+  ],
+  "productTypes": {
+    "mug": { "label": "Ceramic Mug", "priceFrom": 14.99 },
+    "tee": { "label": "Unisex Tee", "priceFrom": 24.99 },
+    "hoodie": { "label": "Pullover Hoodie", "priceFrom": 44.99 },
+    "tote": { "label": "Canvas Tote", "priceFrom": 19.99 },
+    "poster": { "label": "Art Poster", "priceFrom": 16.99 },
+    "canvas": { "label": "Canvas Print", "priceFrom": 32.99 },
+    "ornament": { "label": "Ceramic Ornament", "priceFrom": 12.99 },
+    "phone": { "label": "Phone Case", "priceFrom": 18.99 },
+    "candle": { "label": "Soy Candle", "priceFrom": 22.99 },
+    "journal": { "label": "Hardcover Journal", "priceFrom": 15.99 }
+  }
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Rooted in Grace</title>
+  <desc id="desc">Original faith design: tree with deep roots and elegant typography</desc>
+  <defs>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5B8C5A"/>
+      <stop offset="100%" stop-color="#2F5D3A"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft circle backdrop -->
+  <circle cx="500" cy="480" r="380" fill="#F7F3EB" opacity="0.85"/>
+  <!-- Tree canopy -->
+  <ellipse cx="500" cy="320" rx="210" ry="150" fill="url(#leafGrad)"/>
+  <ellipse cx="380" cy="360" rx="120" ry="95" fill="#3F7A48"/>
+  <ellipse cx="620" cy="355" rx="125" ry="100" fill="#4A8B52"/>
+  <ellipse cx="500" cy="250" rx="130" ry="100" fill="#6A9E5F"/>
+  <!-- Trunk -->
+  <path d="M470 380 Q485 520 455 620 L545 620 Q515 520 530 380 Z" fill="#6B4F3A"/>
+  <!-- Roots -->
+  <path d="M455 620 Q400 680 320 720" stroke="#6B4F3A" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M480 620 Q450 700 400 760" stroke="#6B4F3A" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M520 620 Q550 700 600 760" stroke="#6B4F3A" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M545 620 Q600 680 680 720" stroke="#6B4F3A" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M500 620 Q500 690 500 750" stroke="#8B6B4A" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Small cross in canopy -->
+  <rect x="490" y="280" width="20" height="55" rx="3" fill="#F7F3EB"/>
+  <rect x="472" y="295" width="56" height="18" rx="3" fill="#F7F3EB"/>
+  <!-- Typography -->
+  <text x="500" y="830" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-style="italic" fill="#2C3A2E">Rooted in</text>
+  <text x="500" y="920" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="8" fill="#2F5D3A">GRACE</text>
+</svg>

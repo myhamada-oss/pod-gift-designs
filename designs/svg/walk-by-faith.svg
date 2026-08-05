@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Walk by Faith</title>
+  <desc id="desc">Original faith design: winding trail toward mountains with bold and script typography</desc>
+  <!-- Sky wash -->
+  <rect width="1000" height="1000" fill="#F4F7FA"/>
+  <circle cx="500" cy="420" r="360" fill="#E8EEF4"/>
+  <!-- Distant mountains -->
+  <path d="M120 480 L280 280 L420 420 L520 240 L680 400 L820 300 L920 480 Z" fill="#7A90A8"/>
+  <path d="M120 480 L300 340 L400 440 L540 300 L700 430 L920 480 Z" fill="#5C738C"/>
+  <!-- Snow caps -->
+  <path d="M280 280 L310 320 L250 330 Z" fill="#F8FBFE"/>
+  <path d="M520 240 L555 290 L485 295 Z" fill="#F8FBFE"/>
+  <path d="M820 300 L850 340 L790 345 Z" fill="#F8FBFE"/>
+  <!-- Path -->
+  <path d="M500 480 Q470 560 520 640 Q570 720 480 800 Q430 850 500 900" fill="none" stroke="#C4A574" stroke-width="28" stroke-linecap="round"/>
+  <path d="M500 480 Q470 560 520 640 Q570 720 480 800 Q430 850 500 900" fill="none" stroke="#E8D5B0" stroke-width="12" stroke-linecap="round" stroke-dasharray="2 18"/>
+  <!-- Footprints along path -->
+  <ellipse cx="505" cy="530" rx="8" ry="12" fill="#8B7355" opacity="0.55" transform="rotate(-15 505 530)"/>
+  <ellipse cx="525" cy="555" rx="8" ry="12" fill="#8B7355" opacity="0.55" transform="rotate(10 525 555)"/>
+  <ellipse cx="515" cy="620" rx="8" ry="12" fill="#8B7355" opacity="0.5" transform="rotate(-5 515 620)"/>
+  <!-- Typography -->
+  <text x="500" y="160" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="600" letter-spacing="10" fill="#3D4F63">WALK BY</text>
+  <text x="500" y="250" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-style="italic" fill="#2A3A4A">Faith</text>
+  <line x1="360" y1="940" x2="640" y2="940" stroke="#C4A574" stroke-width="2"/>
+  <text x="500" y="975" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#6A7A8A">NOT BY SIGHT</text>
+</svg>
