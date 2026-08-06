@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Peace Like a River</title>
+  <desc id="desc">Original faith design: flowing river with dove silhouette</desc>
+  <rect width="1000" height="1000" fill="#F2F7F8"/>
+  <!-- Soft backdrop -->
+  <ellipse cx="500" cy="480" rx="360" ry="340" fill="#E4EEF0"/>
+  <!-- River banks suggestion -->
+  <path d="M100 400 Q250 350 400 420 Q550 500 700 380 Q850 280 950 350" fill="none" stroke="#A8C5B8" stroke-width="40" opacity="0.5"/>
+  <!-- River waves -->
+  <path d="M80 480 Q200 420 320 500 Q450 580 580 480 Q720 380 920 460" fill="none" stroke="#5B9AA8" stroke-width="18" stroke-linecap="round"/>
+  <path d="M100 540 Q250 480 380 560 Q520 640 660 540 Q800 460 940 530" fill="none" stroke="#7AB0BC" stroke-width="12" stroke-linecap="round"/>
+  <path d="M120 600 Q280 550 420 620 Q560 690 700 600 Q830 520 900 580" fill="none" stroke="#A0CDD4" stroke-width="8" stroke-linecap="round"/>
+  <!-- Dove -->
+  <g transform="translate(500 280)">
+    <!-- Body -->
+    <ellipse cx="0" cy="20" rx="45" ry="28" fill="#F8FBFC"/>
+    <!-- Wing -->
+    <path d="M-10 10 Q-80 -20 -90 20 Q-60 10 -10 25 Z" fill="#E8F0F4"/>
+    <path d="M10 5 Q80 -40 100 0 Q60 5 15 20 Z" fill="#FFFFFF"/>
+    <!-- Head -->
+    <circle cx="40" cy="5" r="18" fill="#F8FBFC"/>
+    <!-- Beak -->
+    <polygon points="55,5 75,8 55,14" fill="#E8C070"/>
+    <!-- Eye -->
+    <circle cx="48" cy="2" r="3" fill="#3D5A6C"/>
+    <!-- Tail -->
+    <path d="M-40 25 Q-70 40 -55 55 Q-40 40 -30 35 Z" fill="#E0EAEF"/>
+    <!-- Olive branch -->
+    <line x1="60" y1="20" x2="100" y2="45" stroke="#5A8A5E" stroke-width="3"/>
+    <ellipse cx="85" cy="30" rx="10" ry="5" fill="#5A8A5E" transform="rotate(-30 85 30)"/>
+    <ellipse cx="95" cy="40" rx="10" ry="5" fill="#4A7A4E" transform="rotate(-30 95 40)"/>
+  </g>
+  <!-- Typography -->
+  <text x="500" y="740" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-style="italic" fill="#3D6A7A">Peace like a</text>
+  <text x="500" y="830" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="8" fill="#2A4A5A">RIVER</text>
+  <text x="500" y="900" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" letter-spacing="4" fill="#6A8A9A">STEADY · DEEP · TRUE</text>
+</svg>

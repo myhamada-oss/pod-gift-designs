@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Forest Whisper</title>
+  <desc id="desc">Original nature design: stylized deer among pines</desc>
+  <rect width="1000" height="1000" fill="#F3F6F2"/>
+  <!-- Soft ground -->
+  <ellipse cx="500" cy="780" rx="320" ry="50" fill="#D8E2D4" opacity="0.7"/>
+  <!-- Pine trees left -->
+  <g fill="#3D6B4F">
+    <polygon points="220,720 280,480 340,720"/>
+    <polygon points="235,640 280,450 325,640"/>
+    <polygon points="250,560 280,420 310,560"/>
+  </g>
+  <rect x="270" y="720" width="20" height="40" fill="#5C4033"/>
+  <!-- Pine trees right -->
+  <g fill="#2F5A42">
+    <polygon points="700,740 760,460 820,740"/>
+    <polygon points="715,650 760,430 805,650"/>
+    <polygon points="730,560 760,400 790,560"/>
+  </g>
+  <rect x="750" y="740" width="20" height="40" fill="#5C4033"/>
+  <!-- Mid pines -->
+  <g fill="#4A7A58" opacity="0.85">
+    <polygon points="160,700 200,540 240,700"/>
+    <polygon points="820,710 870,530 920,710"/>
+  </g>
+  <!-- Deer body -->
+  <ellipse cx="500" cy="620" rx="95" ry="55" fill="#8B6B4A"/>
+  <!-- Deer neck & head -->
+  <path d="M560 580 Q610 520 600 460 Q590 430 570 440 Q550 450 555 490 Q560 530 540 560 Z" fill="#9A7A55"/>
+  <ellipse cx="575" cy="445" rx="32" ry="26" fill="#A88860"/>
+  <!-- Ear -->
+  <ellipse cx="555" cy="420" rx="12" ry="22" fill="#A88860" transform="rotate(-20 555 420)"/>
+  <ellipse cx="555" cy="420" rx="6" ry="12" fill="#C4A070" transform="rotate(-20 555 420)"/>
+  <!-- Eye -->
+  <circle cx="590" cy="440" r="5" fill="#2C2418"/>
+  <!-- Antlers -->
+  <path d="M560 415 Q540 370 520 350" stroke="#6B4F3A" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M545 385 Q530 375 515 380" stroke="#6B4F3A" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M555 400 Q545 390 535 395" stroke="#6B4F3A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M575 410 Q595 365 620 345" stroke="#6B4F3A" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M590 380 Q605 370 620 375" stroke="#6B4F3A" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M585 395 Q600 388 610 392" stroke="#6B4F3A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Legs -->
+  <rect x="430" y="660" width="14" height="90" rx="4" fill="#6B4F3A"/>
+  <rect x="470" y="665" width="14" height="85" rx="4" fill="#7A5A40"/>
+  <rect x="520" y="665" width="14" height="85" rx="4" fill="#6B4F3A"/>
+  <rect x="555" y="660" width="14" height="90" rx="4" fill="#7A5A40"/>
+  <!-- Tail -->
+  <ellipse cx="410" cy="600" rx="18" ry="12" fill="#A88860"/>
+  <!-- Spots -->
+  <circle cx="480" cy="610" r="8" fill="#C4A070" opacity="0.5"/>
+  <circle cx="520" cy="630" r="6" fill="#C4A070" opacity="0.5"/>
+  <circle cx="500" cy="600" r="5" fill="#C4A070" opacity="0.45"/>
+  <!-- Typography -->
+  <text x="500" y="180" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-style="italic" fill="#2F4A38">Forest</text>
+  <text x="500" y="260" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="10" fill="#3D5A40">WHISPER</text>
+  <text x="500" y="900" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#6A7A6A">LISTEN TO THE QUIET</text>
+</svg>

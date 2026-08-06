@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Side by Side</title>
+  <desc id="desc">Original love design: couple from behind in ribbed sweaters with hearts</desc>
+  <rect width="1000" height="1000" fill="#FDF8F5"/>
+  <!-- Soft ground shadow -->
+  <ellipse cx="500" cy="780" rx="200" ry="30" fill="#EDE4DC" opacity="0.8"/>
+  <!-- Woman (left) -->
+  <!-- Hair -->
+  <path d="M380 320 Q340 300 330 380 Q325 480 350 520 Q370 500 385 480 Q390 400 400 350 Z" fill="#6B4535"/>
+  <path d="M400 310 Q430 290 450 330 Q460 400 455 480 Q440 500 420 490 Q410 400 400 330 Z" fill="#7A5240"/>
+  <!-- Head -->
+  <ellipse cx="400" cy="360" rx="42" ry="48" fill="#E8C4A8"/>
+  <!-- Neck -->
+  <rect x="388" y="400" width="24" height="30" fill="#E0B898"/>
+  <!-- Sweater cream -->
+  <path d="M340 430 Q400 410 460 430 L480 620 L320 620 Z" fill="#F0E8DC"/>
+  <!-- Ribbing lines -->
+  <g stroke="#E0D4C4" stroke-width="2" opacity="0.7">
+    <line x1="360" y1="450" x2="350" y2="610"/>
+    <line x1="380" y1="445" x2="375" y2="610"/>
+    <line x1="400" y1="440" x2="400" y2="610"/>
+    <line x1="420" y1="445" x2="425" y2="610"/>
+    <line x1="440" y1="450" x2="450" y2="610"/>
+  </g>
+  <!-- Arm around man -->
+  <path d="M460 480 Q520 500 560 520" fill="none" stroke="#F0E8DC" stroke-width="36" stroke-linecap="round"/>
+  <!-- Pants -->
+  <rect x="350" y="620" width="45" height="120" rx="8" fill="#5C4033"/>
+  <rect x="405" y="620" width="45" height="120" rx="8" fill="#4A3428"/>
+  
+  <!-- Man (right) -->
+  <!-- Hair -->
+  <ellipse cx="580" cy="340" rx="40" ry="35" fill="#2C2418"/>
+  <path d="M545 340 Q545 300 580 295 Q615 300 615 340 Z" fill="#2C2418"/>
+  <!-- Head -->
+  <ellipse cx="580" cy="360" rx="40" ry="46" fill="#D4A888"/>
+  <!-- Neck -->
+  <rect x="568" y="400" width="24" height="30" fill="#C89878"/>
+  <!-- Sweater blue -->
+  <path d="M520 430 Q580 410 640 430 L660 620 L500 620 Z" fill="#7BA3B8"/>
+  <!-- Ribbing -->
+  <g stroke="#6A92A8" stroke-width="2" opacity="0.7">
+    <line x1="540" y1="450" x2="530" y2="610"/>
+    <line x1="560" y1="445" x2="555" y2="610"/>
+    <line x1="580" y1="440" x2="580" y2="610"/>
+    <line x1="600" y1="445" x2="605" y2="610"/>
+    <line x1="620" y1="450" x2="630" y2="610"/>
+  </g>
+  <!-- Arm around woman -->
+  <path d="M520 480 Q460 500 420 530" fill="none" stroke="#7BA3B8" stroke-width="36" stroke-linecap="round"/>
+  <!-- Hand on shoulder -->
+  <ellipse cx="415" cy="535" rx="18" ry="14" fill="#D4A888"/>
+  <!-- Pants oxblood -->
+  <rect x="520" y="620" width="50" height="120" rx="8" fill="#6B2E2E"/>
+  <rect x="580" y="620" width="50" height="120" rx="8" fill="#5A2424"/>
+  
+  <!-- Hearts -->
+  <g fill="#C45C5C">
+    <path d="M480 250 C480 240 490 230 500 240 C510 230 520 240 520 250 C520 270 500 290 500 290 C500 290 480 270 480 250 Z"/>
+    <path d="M440 220 C440 212 448 205 455 212 C462 205 470 212 470 220 C470 235 455 250 455 250 C455 250 440 235 440 220 Z" opacity="0.8"/>
+    <path d="M530 210 C530 204 536 198 542 204 C548 198 554 204 554 210 C554 222 542 235 542 235 C542 235 530 222 530 210 Z" opacity="0.7"/>
+  </g>
+  <!-- Typography -->
+  <text x="500" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-style="italic" fill="#5C4033">side by side</text>
+  <text x="500" y="880" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" letter-spacing="6" fill="#8A6A5A">ALWAYS BETTER TOGETHER</text>
+</svg>

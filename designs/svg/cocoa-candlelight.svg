@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Cocoa &amp; Candlelight</title>
+  <desc id="desc">Original holiday design: cozy candle with holly and warm glow</desc>
+  <rect width="1000" height="1000" fill="#1A2430"/>
+  <!-- Warm glow -->
+  <circle cx="500" cy="420" r="280" fill="#3D2A18" opacity="0.9"/>
+  <circle cx="500" cy="400" r="180" fill="#5C3A1A" opacity="0.7"/>
+  <circle cx="500" cy="380" r="100" fill="#8B5A20" opacity="0.5"/>
+  <!-- Candle body -->
+  <rect x="430" y="380" width="140" height="280" rx="8" fill="#F5E6C8"/>
+  <rect x="430" y="380" width="140" height="280" rx="8" fill="none" stroke="#E8D4A8" stroke-width="4"/>
+  <!-- Wax drip -->
+  <path d="M445 380 Q450 420 440 450" fill="#F8F0DC" stroke="#E0D0A8" stroke-width="2"/>
+  <path d="M540 380 Q545 410 555 440" fill="#F8F0DC" stroke="#E0D0A8" stroke-width="2"/>
+  <!-- Flame -->
+  <ellipse cx="500" cy="340" rx="22" ry="40" fill="#F4A460"/>
+  <ellipse cx="500" cy="345" rx="12" ry="28" fill="#F7D060"/>
+  <ellipse cx="500" cy="350" rx="6" ry="14" fill="#FFF5D0"/>
+  <!-- Wick -->
+  <line x1="500" y1="380" x2="500" y2="360" stroke="#3D2A18" stroke-width="3"/>
+  <!-- Holder / saucer -->
+  <ellipse cx="500" cy="670" rx="100" ry="20" fill="#8B6914"/>
+  <ellipse cx="500" cy="660" rx="80" ry="12" fill="#A67C1A"/>
+  <!-- Holly left -->
+  <g transform="translate(320 620)">
+    <ellipse cx="0" cy="0" rx="40" ry="22" fill="#2F6B4F" transform="rotate(-30)"/>
+    <ellipse cx="30" cy="10" rx="38" ry="20" fill="#3D7A58" transform="rotate(20)"/>
+    <circle cx="15" cy="25" r="8" fill="#C45C4A"/>
+    <circle cx="30" cy="30" r="7" fill="#B84A3A"/>
+    <circle cx="5" cy="35" r="7" fill="#C45C4A"/>
+  </g>
+  <!-- Holly right -->
+  <g transform="translate(680 620)">
+    <ellipse cx="0" cy="0" rx="40" ry="22" fill="#2F6B4F" transform="rotate(30)"/>
+    <ellipse cx="-30" cy="10" rx="38" ry="20" fill="#3D7A58" transform="rotate(-20)"/>
+    <circle cx="-15" cy="25" r="8" fill="#C45C4A"/>
+    <circle cx="-30" cy="30" r="7" fill="#B84A3A"/>
+    <circle cx="-5" cy="35" r="7" fill="#C45C4A"/>
+  </g>
+  <!-- Typography -->
+  <text x="500" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-style="italic" fill="#F5E6C8">Cocoa &amp;</text>
+  <text x="500" y="240" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="6" fill="#E8C070">CANDLELIGHT</text>
+  <text x="500" y="820" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#A89070">WARMTH FOR THE SEASON</text>
+</svg>
