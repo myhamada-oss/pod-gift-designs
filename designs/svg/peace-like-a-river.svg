@@ -33,5 +33,5 @@
   <!-- Typography -->
   <text x="500" y="740" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-style="italic" fill="#3D6A7A">Peace like a</text>
   <text x="500" y="830" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="8" fill="#2A4A5A">RIVER</text>
-  <text x="500" y="900" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" letter-spacing="4" fill="#6A8A9A">STEADY · DEEP · TRUE</text>
+  <text x="500" y="900" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" letter-spacing="4" fill="#6A8A9A">STEADY Â· DEEP Â· TRUE</text>
 </svg>
